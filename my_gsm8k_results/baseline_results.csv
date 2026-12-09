@@ -1,0 +1,2 @@
+method,examples,tokens,train_gpu_hours_approx,test_questions,exact_match_accuracy,avg_generated_tokens
+token_matched_unfiltered_cot,7554,1640597,0.852,1319,0.6368460955269143,139.76648976497347

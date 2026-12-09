@@ -1,0 +1,21 @@
+{
+  "experiment": "token_matched_unfiltered_cot",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "seed": 42,
+  "smoke_test": false,
+  "gpu": "Tesla T4",
+  "training_seconds": 3068.5427634716034,
+  "train_loss": 0.1861065475869987,
+  "epochs": 1,
+  "lr": 0.0002,
+  "max_length": 1536,
+  "batch_size": 1,
+  "grad_accum": 16,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "examples": 7554,
+  "tokens_before_truncation": 1640597,
+  "tokens_after_truncation_estimate": 1640597,
+  "max_tokens": 572,
+  "truncated_examples": 0
+}

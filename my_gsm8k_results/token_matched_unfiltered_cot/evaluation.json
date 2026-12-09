@@ -1,0 +1,12 @@
+{
+  "experiment": "token_matched_unfiltered_cot",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "accuracy": 0.6368460955269143,
+  "accuracy_percent": 63.68,
+  "correct": 840,
+  "evaluated": 1319,
+  "avg_generated_tokens": 139.76648976497347,
+  "evaluation_seconds_this_run": 8893.254270076752,
+  "smoke_test": false,
+  "seed": 42
+}
