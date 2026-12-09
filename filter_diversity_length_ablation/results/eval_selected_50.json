@@ -1,0 +1,76 @@
+{
+  "result": {
+    "tag": "50",
+    "n": 1319,
+    "correct": 182,
+    "acc_pct": 13.8,
+    "avg_gen_tokens": 47.03,
+    "max_new_tokens": 768,
+    "adapter": "/home/ec2-user/SageMaker/qwen-selected-cot/saves/qlora_selected_50/adapter"
+  },
+  "samples": [
+    {
+      "i": 0,
+      "pred": 40.0,
+      "gold": 18.0,
+      "ok": false,
+      "tail": ": Calculate total eggs laid per day.\nTotal eggs = 16\n\nStep 2: Calculate eggs eaten for breakfast.\nEggs for breakfast = 3 * 7 (assuming 7 days)\n\nFinal answer: 40"
+    },
+    {
+      "i": 1,
+      "pred": 3.0,
+      "gold": 3.0,
+      "ok": true,
+      "tail": "Step 1: Calculate the amount of white fiber needed.\n- Blue fiber: 2 bolts\n- White fiber: \\( \\frac{2}{2} = 1 \\) bolt\n\nFinal answer: 3"
+    },
+    {
+      "i": 2,
+      "pred": 260000.0,
+      "gold": 70000.0,
+      "ok": false,
+      "tail": " value of the house after repairs.\nNew value = Original value + (Original value * Repair percentage)\nNew value = $80,000 + ($80,000 * 1.5)\n\nFinal answer: 260000"
+    },
+    {
+      "i": 4,
+      "pred": 30.0,
+      "gold": 20.0,
+      "ok": false,
+      "tail": "Step 1: Calculate total feed given in the morning.\n15 cups\n\nStep 2: Calculate total feed given in the afternoon.\n\nFinal answer: 30"
+    },
+    {
+      "i": 5,
+      "pred": 80.0,
+      "gold": 64.0,
+      "ok": false,
+      "tail": "Step 1: Calculate the cost of the first glass.\nCost of first glass = $5\n\nStep 2: Calculate the cost of each subsequent glass.\n\nFinal answer: 80"
+    },
+    {
+      "i": 6,
+      "pred": 360.0,
+      "gold": 260.0,
+      "ok": false,
+      "tail": "e number of sheep in Charleston.\nSeattle has 20 sheep, and Charleston has 4 times as many:\n\\[ \\text{Charleston's sheep} = 4 \\times 20 = 80 \\]\n\nFinal answer: 360"
+    },
+    {
+      "i": 7,
+      "pred": 35.0,
+      "gold": 160.0,
+      "ok": false,
+      "tail": "wnload the first 80% of the file.\n- Normal speed: 2 GB/min\n- Time for 80%: \\( \\frac{200 \\text{ GB}}{2 \\text{ GB/min}} = 100 \\text{ minutes} \\)\n\nFinal answer: 35"
+    },
+    {
+      "i": 8,
+      "pred": 150.0,
+      "gold": 45.0,
+      "ok": false,
+      "tail": "urs = 180 miles.\n\nStep 2: Calculate distance covered in the first 2 hours with 30 mph.\nDistance = Speed \u00d7 Time = 30 mph \u00d7 2 hours = 60 miles.\n\nFinal answer: 150"
+    },
+    {
+      "i": 9,
+      "pred": 630.0,
+      "gold": 460.0,
+      "ok": false,
+      "tail": "Step 1: Calculate the earnings for the first 40 hours.\n40 hours * $10/hour = $400\n\nStep 2: Calculate the number of overtime hours.\n\nFinal answer: 630"
+    }
+  ]
+}

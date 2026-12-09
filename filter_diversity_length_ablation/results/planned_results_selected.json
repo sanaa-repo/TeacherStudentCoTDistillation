@@ -1,0 +1,26 @@
+[
+  {
+    "setting": "Unfiltered CoT (midway baseline)",
+    "train_tokens": 4875184,
+    "acc_pct": 67.25,
+    "avg_gen_tokens": "TBD if not already logged"
+  },
+  {
+    "setting": "Selected CoT 100% (quality/diversity)",
+    "train_tokens": 954397,
+    "acc_pct": 64.52,
+    "avg_gen_tokens": 142.8
+  },
+  {
+    "setting": "Selected CoT 50% length",
+    "train_tokens": 418745,
+    "acc_pct": 13.8,
+    "avg_gen_tokens": 47.03
+  },
+  {
+    "setting": "Selected CoT 25% length",
+    "train_tokens": 202607,
+    "acc_pct": 8.26,
+    "avg_gen_tokens": 26.59
+  }
+]

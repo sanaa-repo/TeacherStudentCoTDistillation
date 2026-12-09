@@ -1,0 +1,87 @@
+{
+  "n_traces": 22419,
+  "n_questions": 7473,
+  "gsm8k_train_size": 7473,
+  "join_verified": true,
+  "join_spot_checks": [
+    {
+      "question_id": 0,
+      "question_prefix": "Natalia sold clips to 48 of her friends in April, and then she sold half as many",
+      "gold": 72.0,
+      "trace_has_question_numbers": true,
+      "trace_prefix": "Step 1: Calculate the number of clips sold in May.\nClips in May = Clips in April"
+    },
+    {
+      "question_id": 1,
+      "question_prefix": "Weng earns $12 an hour for babysitting. Yesterday, she just did 50 minutes of ba",
+      "gold": 10.0,
+      "trace_has_question_numbers": true,
+      "trace_prefix": "Step 1: Convert 50 minutes to hours. 50 minutes \u00f7 60 minutes/hour = 5/6 hours.\nS"
+    },
+    {
+      "question_id": 2,
+      "question_prefix": "Betty is saving money for a new wallet which costs $100. Betty has only half of ",
+      "gold": 5.0,
+      "trace_has_question_numbers": true,
+      "trace_prefix": "Step 1: Calculate how much money Betty currently has.\n- The wallet costs $100.\n-"
+    },
+    {
+      "question_id": 3,
+      "question_prefix": "Julie is reading a 120-page book. Yesterday, she was able to read 12 pages and t",
+      "gold": 42.0,
+      "trace_has_question_numbers": true,
+      "trace_prefix": "Step 1: Calculate pages read today.\nPages read today = 2 \u00d7 12 = 24 pages.\n\nStep "
+    },
+    {
+      "question_id": 4,
+      "question_prefix": "James writes a 3-page letter to 2 different friends twice a week.  How many page",
+      "gold": 624.0,
+      "trace_has_question_numbers": true,
+      "trace_prefix": "Step 1: Calculate pages per week\nPages per week = 3 pages/letter * 2 letters * 2"
+    },
+    {
+      "question_id": 5,
+      "question_prefix": "Mark has a garden with flowers. He planted plants of three different colors in i",
+      "gold": 35.0,
+      "trace_has_question_numbers": true,
+      "trace_prefix": "Step 1: Calculate the number of purple flowers.\n- Yellow flowers: 10\n- Purple fl"
+    },
+    {
+      "question_id": 6,
+      "question_prefix": "Albert is wondering how much pizza he can eat in one day. He buys 2 large pizzas",
+      "gold": 48.0,
+      "trace_has_question_numbers": true,
+      "trace_prefix": "Step 1: Calculate slices from large pizzas.\n2 large pizzas \u00d7 16 slices per large"
+    }
+  ],
+  "status_counts": {
+    "correct": 21029,
+    "incorrect": 1390,
+    "unparseable": 0
+  },
+  "status_rates": {
+    "correct": 0.938,
+    "incorrect": 0.062,
+    "unparseable": 0.0
+  },
+  "extract_methods": {
+    "final_answer": 22161,
+    "last_number": 258
+  },
+  "n_correct_traces": 21029,
+  "n_correct_quality_pass": 20966,
+  "n_questions_with_ge1_correct": 7225,
+  "n_questions_with_0_correct": 248,
+  "n_questions_multi_correct": 7084,
+  "selection_mode": "pick_one",
+  "n_selected": 7225,
+  "n_selected_quality_pass": 7218,
+  "correctness_rate_per_trace": 0.938,
+  "question_coverage_ge1_correct": 0.9668,
+  "outputs": {
+    "filter_stats": "/cursor/stores/bc-6a59f761-778f-4af2-a86b-9ac26b4ff773/docs/data/filter_stats.json",
+    "filtered_correct": "/cursor/stores/bc-6a59f761-778f-4af2-a86b-9ac26b4ff773/docs/data/filtered_correct.jsonl",
+    "filtered_selected": "/cursor/stores/bc-6a59f761-778f-4af2-a86b-9ac26b4ff773/docs/data/filtered_selected.jsonl",
+    "filtering_results_md": "/cursor/stores/bc-6a59f761-778f-4af2-a86b-9ac26b4ff773/docs/filtering-results.md"
+  }
+}
